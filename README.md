@@ -1,9 +1,9 @@
- Clínica App
+ #Clínica App
 
 Sistema simples para simular o atendimento de uma clínica médica.
 O projeto permite que usuários façam cadastro, login e agendem consultas, além de trazer algumas funcionalidades extras como busca de endereço e previsão do tempo.
 
- Sobre o projeto
+ #Sobre o projeto
 
 Esse projeto foi desenvolvido com o objetivo de praticar conceitos de desenvolvimento web, como:
 
@@ -15,7 +15,7 @@ consumo de APIs externas
 
 integração entre frontend e backend
 
- Tecnologias utilizadas
+ #Tecnologias utilizadas
 
 Frontend: Vue.js
 
@@ -29,7 +29,7 @@ API de CEP: ViaCEP
 
 API de clima: Open-Meteo
 
- Funcionalidades
+ #Funcionalidades
 
 Cadastro e login de usuários
 
@@ -51,7 +51,7 @@ Busca automática de endereço pelo CEP
 
 Exibição da previsão do tempo no dia da consulta
 
- Como rodar o projeto
+ #Como rodar o projeto
 1. Clonar o repositório
 git clone https://github.com/seu-usuario/clinica-app.git
 cd clinica-app
@@ -59,13 +59,13 @@ cd clinica-app
 cd backend
 npm install
 
-Criar um arquivo .env:
+#Criar um arquivo .env:
 
 PORT=3005
 MONGO_URI=sua_string_do_mongo
 JWT_SECRET=seu_segredo
 
-Rodar o servidor:
+#Rodar o servidor:
 
 node server.js
 3. Rodar o frontend

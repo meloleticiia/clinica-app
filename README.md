@@ -82,3 +82,7 @@ http://localhost:5173
 clinica-app/
 ├── backend/
 ├── frontend/
+
+## 🎯 Objetivo
+
+Desenvolver uma aplicação simples para simular o funcionamento de uma clínica, permitindo praticar conceitos de desenvolvimento web.
